@@ -1,0 +1,16 @@
+To reduce the amount of typing, here are some canned answers:
+
+## good first issue
+
+I added the `good first issue` label to encourage more people to contribute to this project.
+
+- If you are new to open source or this project, this issue is for you!
+- If you are already a contributor, you can help by encouraging and helping your friend make their first contribution here.
+
+---
+
+[Description]
+
+**Task:** [Description]
+
+**Please comment on this issue if you want to work on it.** After commenting, please start working on it within one day (otherwise the task may be given to another person after inactivity). Feel free to ask any question here.
